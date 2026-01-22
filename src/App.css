@@ -1,0 +1,33 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+  background: #f8fafc;
+  transition: background 0.3s ease;
+}
+
+.app.dark-mode {
+  background: #0f172a;
+}
+
+.main-container {
+  flex: 1;
+  margin-left: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+.content-area {
+  flex: 1;
+  padding: 24px;
+  overflow-x: auto;
+}
+
+@media (max-width: 1024px) {
+  .main-container {
+    margin-left: 0;
+  }
+  
+  .content-area {
+    padding: 16px;
+  }
+}

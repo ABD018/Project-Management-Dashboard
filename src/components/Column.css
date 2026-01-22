@@ -1,0 +1,145 @@
+.column {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 16px;
+  min-width: 320px;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 180px);
+}
+
+.dark-mode .column {
+  background: #1e293b;
+}
+
+.column-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.column-title-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.column-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.column-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0;
+}
+
+.dark-mode .column-title {
+  color: #f1f5f9;
+}
+
+.task-count {
+  background: #e2e8f0;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.dark-mode .task-count {
+  background: #334155;
+  color: #94a3b8;
+}
+
+.column-menu-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: none;
+  color: #94a3b8;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.column-menu-btn:hover {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.dark-mode .column-menu-btn:hover {
+  background: #334155;
+  color: #f1f5f9;
+}
+
+.task-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 4px;
+  min-height: 100px;
+  transition: background 0.2s ease;
+}
+
+.task-list.dragging-over {
+  background: rgba(99, 102, 241, 0.05);
+  border-radius: 8px;
+}
+
+.add-task-btn {
+  width: 100%;
+  padding: 10px;
+  background: none;
+  border: 2px dashed #cbd5e1;
+  border-radius: 8px;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  transition: all 0.2s ease;
+}
+
+.add-task-btn:hover {
+  border-color: #6366f1;
+  color: #6366f1;
+  background: rgba(99, 102, 241, 0.05);
+}
+
+/* Scrollbar for task list */
+.task-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.task-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.task-list::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+.task-list::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@media (max-width: 768px) {
+  .column {
+    min-width: 280px;
+    max-width: 280px;
+  }
+}
